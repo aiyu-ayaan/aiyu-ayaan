@@ -41,11 +41,11 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 <!-- latest-projects:start -->
 <p align="center">
   <a href="https://github.com/aiyu-ayaan/Relay"><img src="assets/latest-1.svg" width="49%" alt="Relay: Local-first phone-to-computer continuity: encrypted LAN sync for notifications, clipboard, files, photos, media, remote commands, and Bluetooth HFP calls. Built with Rust (Slint) &amp; Android (Jetpack Compose)." /></a>
-  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/latest-2.svg" width="49%" alt="Aiyu: Developer portfolio &amp; CMS built with Rust (Axum), Vite, React 19, Tailwind 4, and SQLite. Admin panel, 52 themes, Gemini AI, LaTeX resume studio, blog, gallery, cron scheduler, and MCP server." /></a>
+  <a href="https://github.com/aiyu-ayaan/Findex"><img src="assets/latest-2.svg" width="49%" alt="Findex: Beautiful open-source Android file manager built with Jetpack Compose and Material 3 Expressive. Multi-tab and dual-pane browsing, storage analyzer, duplicate finder, cleaner, archive tools, recycle bin. Fast, fluid and privacy-focused." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/RideLink"><img src="assets/latest-3.svg" width="49%" alt="RideLink: Open-source TVS Connect alternative for TVS Ntorq 125 (Race XP, XT, SmartXonnect). Google Maps turn-by-turn arrows on the scooter display, caller ID, WhatsApp counts, ride analytics. No account, no cloud, no tracking." /></a>
-  <a href="https://github.com/aiyu-ayaan/Switchboard"><img src="assets/latest-4.svg" width="49%" alt="Switchboard: Control your PC from your phone: brightness and contrast for every monitor (DDC/CI), volume, media playback and power. End-to-end encrypted on your own network, QR pairing, no account. Rust daemon, Electron desktop app, native Android." /></a>
+  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/latest-3.svg" width="49%" alt="Aiyu: Developer portfolio &amp; CMS built with Rust (Axum), Vite, React 19, Tailwind 4, and SQLite. Admin panel, 52 themes, Gemini AI, LaTeX resume studio, blog, gallery, cron scheduler, and MCP server." /></a>
+  <a href="https://github.com/aiyu-ayaan/RideLink"><img src="assets/latest-4.svg" width="49%" alt="RideLink: Open-source TVS Connect alternative for TVS Ntorq 125 (Race XP, XT, SmartXonnect). Google Maps turn-by-turn arrows on the scooter display, caller ID, WhatsApp counts, ride analytics. No account, no cloud, no tracking." /></a>
 </p>
 <!-- latest-projects:end -->
 
