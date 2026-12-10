@@ -40,12 +40,12 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 
 <!-- latest-projects:start -->
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Kinema"><img src="assets/latest-1.svg" width="49%" alt="Kinema: Fast self-hosted media server in Rust, a lightweight Plex and Jellyfin alternative. Direct play first, near-zero idle CPU, TMDB metadata, family profiles, HTTPS by default. Stream movies and TV to web, desktop and native Android. Runs on a Raspberry Pi." /></a>
-  <a href="https://github.com/aiyu-ayaan/Linux-Config"><img src="assets/latest-2.svg" width="49%" alt="Linux-Config: Personal Linux desktop setup: GNOME on X11 terminal-style shell, Catppuccin Mocha, zsh kit, clipboard history and snipping, Chrome media bridge. Self-contained kits for Linux Mint." /></a>
+  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/latest-1.svg" width="49%" alt="Aiyu: Developer portfolio &amp; CMS built with Rust (Axum), Vite, React 19, Tailwind 4, and SQLite. Admin panel, 52 themes, Gemini AI, LaTeX resume studio, blog, gallery, cron scheduler, and MCP server." /></a>
+  <a href="https://github.com/aiyu-ayaan/tty-desktop"><img src="assets/latest-2.svg" width="49%" alt="tty-desktop: Personal Linux desktop setup: GNOME on X11 terminal-style shell, Catppuccin Mocha, zsh kit, clipboard history and snipping, Chrome media bridge. Self-contained kits for Linux Mint." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Parley"><img src="assets/latest-3.svg" width="49%" alt="Parley: Lightweight multi-account WhatsApp Web client for Linux. Each account gets its own window, login and dock icon, with native notifications, tray unread count and autostart. Written in Rust on the system WebKitGTK, no bundled Chromium." /></a>
-  <a href="https://github.com/aiyu-ayaan/RideLink"><img src="assets/latest-4.svg" width="49%" alt="RideLink: Open-source TVS Connect alternative for TVS Ntorq 125 (Race XP, XT, SmartXonnect). Google Maps turn-by-turn arrows on the scooter display, caller ID, WhatsApp counts, ride analytics. No account, no cloud, no tracking." /></a>
+  <a href="https://github.com/aiyu-ayaan/Domus"><img src="assets/latest-3.svg" width="49%" alt="Domus: Self-hosted, local-first smart home hub in Rust. Lightweight Home Assistant alternative: Tuya, Tapo, Xiaomi, Hue and MQTT/Zigbee2MQTT, built-in Matter bridge for Google Home, Apple Home and Alexa, energy bill tracking, automations. Web, desktop and Android." /></a>
+  <a href="https://github.com/aiyu-ayaan/Parley"><img src="assets/latest-4.svg" width="49%" alt="Parley: Lightweight multi-account WhatsApp Web client for Linux. Each account gets its own window, login and dock icon, with native notifications, tray unread count and autostart. Written in Rust on the system WebKitGTK, no bundled Chromium." /></a>
 </p>
 <!-- latest-projects:end -->
 
