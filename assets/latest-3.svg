@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="196" viewBox="0 0 410 196" role="img" aria-label="Parley: Lightweight multi-account WhatsApp Web client for Linux. Each account gets its own window, login and dock icon, with native notifications, tray unread count and autostart. Written in Rust on the system WebKitGTK, no bundled Chromium.">
-  <title>Parley</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="196" viewBox="0 0 410 196" role="img" aria-label="Domus: Self-hosted, local-first smart home hub in Rust. Lightweight Home Assistant alternative: Tuya, Tapo, Xiaomi, Hue and MQTT/Zigbee2MQTT, built-in Matter bridge for Google Home, Apple Home and Alexa, energy bill tracking, automations. Web, desktop and Android.">
+  <title>Domus</title>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; }
     .muted { fill: #86868b; }
@@ -46,21 +46,21 @@
     <rect x="6.5" y="8.5" width="387" height="167" rx="12" fill="none" stroke="#2b2b30"/>
     <g transform="translate(6, 8)">
       <g class="cube"><path d="M34 25L45 30.5L34 36L23 30.5Z" fill="#e6bca3"/><path d="M23 30.5L34 36L34 47L23 41.5Z" fill="#ad8167"/><path d="M45 30.5L34 36L34 47L45 41.5Z" fill="#6b4f3f"/></g>
-      <text x="56" y="34" class="text" style="font-size:16px;font-weight:700">Parley</text>
-      <text x="56" y="50" class="small muted">pushed Dec 8</text>
+      <text x="56" y="34" class="text" style="font-size:16px;font-weight:700">Domus</text>
+      <text x="56" y="50" class="small muted">pushed Dec 10</text>
       <g transform="translate(368, 22)">
-        <text x="0" y="12" text-anchor="end" class="text" font-weight="600">0</text>
+        <text x="0" y="12" text-anchor="end" class="text" font-weight="600">4</text>
         <path d="M6 .6l1.7 3.4 3.7.5-2.7 2.6.6 3.7L6 9.1 2.7 10.8l.6-3.7L.6 4.5l3.7-.5z" transform="translate(-24.3, 1.5)" fill="#ff9f0a"/>
       </g>
-      <text x="20" y="78" class="muted">Lightweight multi-account WhatsApp Web client</text>
-      <text x="20" y="96" class="muted">for Linux. Each account gets its own window,</text>
-      <text x="20" y="114" class="muted">login and dock icon, with native…</text>
+      <text x="20" y="78" class="muted">Self-hosted, local-first smart home hub in</text>
+      <text x="20" y="96" class="muted">Rust. Lightweight Home Assistant alternative:</text>
+      <text x="20" y="114" class="muted">Tuya, Tapo, Xiaomi, Hue and…</text>
       <circle cx="25" cy="148" r="5" fill="#dea584"/>
       <text x="37" y="152" class="text small">Rust</text>
       <path d="M3 1.2a1.5 1.5 0 0 1 .6 2.9v1.2c0 .5.4.9.9.9h3c.5 0 .9-.4.9-.9V4.1a1.5 1.5 0 1 1 1.2 0v1.2A2.1 2.1 0 0 1 7.5 7.4H6.6v1.5a1.5 1.5 0 1 1-1.2 0V7.4H4.5A2.1 2.1 0 0 1 2.4 5.3V4.1A1.5 1.5 0 0 1 3 1.2z" transform="translate(71.8, 142)" fill="#86868b"/>
       <text x="87.8" y="152" class="muted small">0</text>
-      <rect x="260.2" y="139" width="107.8" height="18" rx="9" fill="#ff9f0a" fill-opacity=".12" stroke="#ff9f0a" stroke-opacity=".45"/>
-      <text x="361" y="152" text-anchor="end" class="small" fill="#ff9f0a">v0.0.1-alpha.2</text>
+      <rect x="266.9" y="139" width="101.10000000000001" height="18" rx="9" fill="#ff9f0a" fill-opacity=".12" stroke="#ff9f0a" stroke-opacity=".45"/>
+      <text x="361" y="152" text-anchor="end" class="small" fill="#ff9f0a">v0.0.1-beta.2</text>
     </g>
   </g>
 </svg>
