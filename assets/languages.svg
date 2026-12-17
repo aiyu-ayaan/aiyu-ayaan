@@ -26,12 +26,12 @@
   </style>
   <ellipse cx="205" cy="95" rx="183" ry="5" fill="#000" opacity=".55"/>
   <g class="seg" style="--i:0"><path d="M20 66L100 66L100 86L20 86Z" fill="#8762cc"/><path d="M20 66L100 66L116 55L36 55Z" fill="#b68fff"/><path d="M100 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:1"><path d="M100 66L159.5 66L159.5 86L100 86Z" fill="#27609e"/><path d="M100 66L159.5 66L175.5 55L116 55Z" fill="#508ccf"/><path d="M159.5 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:2"><path d="M159.5 66L209.8 66L209.8 86L159.5 86Z" fill="#2a5b84"/><path d="M159.5 66L209.8 66L225.8 55L175.5 55Z" fill="#5387b3"/><path d="M209.8 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:3"><path d="M209.8 66L257.2 66L257.2 86L209.8 86Z" fill="#c1b348"/><path d="M209.8 66L257.2 66L273.2 55L225.8 55Z" fill="#f3e573"/><path d="M257.2 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:4"><path d="M257.2 66L289.1 66L289.1 86L257.2 86Z" fill="#b2846a"/><path d="M257.2 66L289.1 66L305.1 55L273.2 55Z" fill="#e3b396"/><path d="M289.1 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:5"><path d="M289.1 66L313.4 66L313.4 86L289.1 86Z" fill="#ca8f23"/><path d="M289.1 66L313.4 66L329.4 55L305.1 55Z" fill="#fcbe4c"/><path d="M313.4 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:6"><path d="M313.4 66L374 66L374 86L313.4 86Z" fill="#6b6b6f"/><path d="M313.4 66L374 66L390 55L329.4 55Z" fill="#98989c"/><path d="M374 66L390 55L390 75L374 86Z" fill="#3c3c3f"/><path d="M374 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:1"><path d="M100 66L159.4 66L159.4 86L100 86Z" fill="#27609e"/><path d="M100 66L159.4 66L175.4 55L116 55Z" fill="#508ccf"/><path d="M159.4 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:2"><path d="M159.4 66L209.7 66L209.7 86L159.4 86Z" fill="#2a5b84"/><path d="M159.4 66L209.7 66L225.7 55L175.4 55Z" fill="#5387b3"/><path d="M209.7 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:3"><path d="M209.7 66L257.3 66L257.3 86L209.7 86Z" fill="#c1b348"/><path d="M209.7 66L257.3 66L273.3 55L225.7 55Z" fill="#f3e573"/><path d="M257.3 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:4"><path d="M257.3 66L289.1 66L289.1 86L257.3 86Z" fill="#b2846a"/><path d="M257.3 66L289.1 66L305.1 55L273.3 55Z" fill="#e3b396"/><path d="M289.1 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:5"><path d="M289.1 66L313.5 66L313.5 86L289.1 86Z" fill="#ca8f23"/><path d="M289.1 66L313.5 66L329.5 55L305.1 55Z" fill="#fcbe4c"/><path d="M313.5 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:6"><path d="M313.5 66L374 66L374 86L313.5 86Z" fill="#6b6b6f"/><path d="M313.5 66L374 66L390 55L329.5 55Z" fill="#98989c"/><path d="M374 66L390 55L390 75L374 86Z" fill="#3c3c3f"/><path d="M374 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
   <g class="fade" style="--i:0"><rect x="20" y="112.5" width="10" height="10" rx="2.5" fill="#A97BFF"/>
   <text x="38" y="122" class="text">Kotlin</text>
   <text x="189" y="122" class="muted" text-anchor="end">22.6%</text></g>
