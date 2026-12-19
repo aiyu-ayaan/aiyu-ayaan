@@ -91,12 +91,6 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 </details>
 <!-- featured-projects:end -->
 
-### How BetweenUs is built
-
-<p align="center">
-  <a href="https://github.com/aiyu-ayaan/BetweenUs#readme"><img src="assets/architecture.svg" width="100%" alt="BetweenUs architecture: desktop, web and Android clients reach seven NestJS services through a Cloudflare Tunnel and an Nginx gateway, backed by PostgreSQL and Redis. Calls go client to client over WebRTC with no media server." /></a>
-</p>
-
 <details>
 <summary><b>More projects</b></summary>
 <br>
@@ -171,7 +165,27 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
   <a href="https://github.com/aiyu-ayaan?tab=repositories"><img src="assets/galaxy.svg" width="100%" alt="Every public repository drawn as a rotating galaxy, sized by stars and coloured by language" /></a>
 </p>
 <p align="center">
+  <a href="https://github.com/aiyu-ayaan?tab=repositories&sort=created"><img src="assets/drift.svg" width="100%" alt="Language drift: public repositories started each year, stacked by primary language" /></a>
+</p>
+<p align="center">
   <img src="assets/stats.svg" width="49%" alt="GitHub stats" />
   <img src="assets/languages.svg" width="49%" alt="Most used languages" />
 </p>
+
+### Biggest repositories by lines of code
+
+<!-- top-loc:start -->
+<p align="center">
+  <a href="https://github.com/aiyu-ayaan/BetweenUs"><img src="assets/loc-1.svg" width="49%" alt="BetweenUs: 210,319 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/loc-2.svg" width="49%" alt="Aiyu: 123,857 lines of code" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aiyu-ayaan/Domus"><img src="assets/loc-3.svg" width="49%" alt="Domus: 91,853 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Findex"><img src="assets/loc-4.svg" width="49%" alt="Findex: 79,017 lines of code" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aiyu-ayaan/Kinema"><img src="assets/loc-5.svg" width="49%" alt="Kinema: 78,842 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Monolith"><img src="assets/loc-6.svg" width="49%" alt="Monolith: 78,009 lines of code" /></a>
+</p>
+<!-- top-loc:end -->
 <sub>Every card on this page is a hand-built SVG: the 3D solids are projected to plain paths by <a href="scripts/generate-stats.mjs"><code>scripts/generate-stats.mjs</code></a>, which has no dependencies, and the motion is CSS inside the image. Each data file is checked against a schema in <a href="data/schema"><code>data/schema</code></a> before anything is built. A GitHub Action in this repository regenerates the cards and the latest-projects links every six hours. The hero, stack and timeline content and every text section on this page live as JSON in <a href="data"><code>data/</code></a>.</sub>

@@ -1,5 +1,5 @@
-// Generates the cards used in README.md (stats, languages, 3D contribution
-// skyline, latest projects, releases, plus the hero, stack and experience
+// Generates the cards used in README.md (stats, languages, language drift,
+// lines of code, 3D contribution skyline, latest projects, releases, plus the hero, stack and experience
 // cards whose content lives in data/*.json) and rebuilds the marked blocks
 // of README.md from that data.
 // No dependencies: Node 20+ and a GitHub token in GITHUB_TOKEN.
@@ -8,8 +8,11 @@
 //
 // Colours and the terminal chrome mirror https://me.aiyu.co.in
 
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
+import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { validateData } from './validate-data.mjs';
 
@@ -24,6 +27,9 @@ const DATA_DIR = join(OUT_DIR, '..', 'data');
 const MAX_LANGS = 6;
 const LATEST_COUNT = 4;
 const RELEASE_COUNT = 8;
+const LOC_COUNT = 6;
+// Repositories left out of the lines-of-code cards, by name (case ignored).
+const LOC_SKIP = new Set(['domus-python']);
 
 const theme = {
   bg: '#0b0b0d',
@@ -112,6 +118,7 @@ query ($login: String!, $after: String) {
         isPrivate
         isArchived
         pushedAt
+        createdAt
         forkCount
         primaryLanguage { name color }
         releases(first: 5, orderBy: { field: CREATED_AT, direction: DESC }) {
@@ -803,7 +810,7 @@ const table = (head, rows) =>
 // shields.io path segment: dashes and underscores are doubled, spaces become underscores.
 const badgePart = (s) => encodeURIComponent(s.replace(/-/g, '--').replace(/_/g, '__').replace(/ /g, '_'));
 
-function readmeBlocks(projects) {
+function readmeBlocks(projects, byLines) {
   const cell = (repo, i) =>
     `  <a href="${repo.url}"><img src="assets/latest-${i + 1}.svg" width="49%" alt="${esc(`${repo.name}: ${plain(repo.description)}`)}" /></a>`;
   // Two cards per centred row.
@@ -822,6 +829,12 @@ function readmeBlocks(projects) {
       .join('\n')}\n</p>`,
     about: [...content.about.paragraphs, content.about.bullets.map((b) => `- **${b.label}:** ${b.text}`).join('\n')].join('\n\n'),
     'latest-projects': grid(projects.map(cell)),
+    'top-loc': grid(
+      byLines.map(
+        ({ repo, lines }, i) =>
+          `  <a href="${repo.url}"><img src="assets/loc-${i + 1}.svg" width="49%" alt="${esc(`${repo.name}: ${lines.toLocaleString('en-US')} lines of code`)}" /></a>`,
+      ),
+    ),
     'featured-projects': `${grid(
       content.featured.map(
         (p, i) =>
@@ -841,7 +854,7 @@ function readmeBlocks(projects) {
   };
 }
 
-async function updateReadme(projects) {
+async function updateReadme(projects, byLines) {
   let readme;
   try {
     readme = await readFile(README, 'utf8');
@@ -849,7 +862,7 @@ async function updateReadme(projects) {
     return;
   }
   let next = readme;
-  for (const [name, body] of Object.entries(readmeBlocks(projects))) {
+  for (const [name, body] of Object.entries(readmeBlocks(projects, byLines))) {
     const start = `<!-- ${name}:start -->`;
     const end = `<!-- ${name}:end -->`;
     const from = next.indexOf(start);
@@ -1197,6 +1210,259 @@ function seeded(seed) {
   };
 }
 
+// ---------------------------------------------------------------------------
+// Lines of code. GitHub reports bytes per language, not lines, so the largest
+// public repositories are shallow-cloned and their tracked text files counted.
+// ---------------------------------------------------------------------------
+
+const run = promisify(execFile);
+// shortcut: skips data, docs, lockfiles and build output by path only; generated
+// source that is committed still counts. Switch to a linguist-aware counter if that skews.
+const NOT_CODE =
+  /(^|\/)(node_modules|vendor|dist|build|\.idea|\.vscode)\/|\.(json|lock|md|mdx|txt|csv|tsv|svg|map|log|snap)$|\.min\.(js|css)$|(^|\/)(package-lock\.json|pnpm-lock\.yaml|yarn\.lock|gradlew(\.bat)?)$/i;
+
+const repoBytes = (repo) => repo.languages.edges.reduce((sum, e) => sum + e.size, 0);
+
+async function countLines(repo, root) {
+  const dir = join(root, repo.name);
+  await run('git', ['clone', '--depth', '1', '--quiet', `${repo.url}.git`, dir], { timeout: 180_000 });
+  const { stdout } = await run('git', ['-C', dir, 'ls-files', '-z'], { maxBuffer: 1 << 28 });
+  let lines = 0;
+  for (const file of stdout.split('\0')) {
+    if (!file || NOT_CODE.test(file)) continue;
+    let buf;
+    try {
+      buf = await readFile(join(dir, file));
+    } catch {
+      continue; // symlinks to folders, submodules
+    }
+    if (buf.includes(0)) continue; // binary
+    for (const line of buf.toString('utf8').split('\n')) if (line.trim()) lines++;
+  }
+  return lines;
+}
+
+// The largest public repositories by GitHub's byte count, re-ranked by counted
+// non-blank lines. A repository that fails to clone is left out, not fatal.
+async function topByLines(data) {
+  const candidates = data.repos
+    .filter((r) => !r.isArchived && repoBytes(r) > 0 && !LOC_SKIP.has(r.name.toLowerCase()))
+    .sort((a, b) => repoBytes(b) - repoBytes(a))
+    .slice(0, LOC_COUNT + 2);
+  const root = await mkdtemp(join(tmpdir(), 'loc-'));
+  try {
+    const counted = [];
+    for (const repo of candidates) {
+      try {
+        counted.push({ repo, lines: await countLines(repo, root) });
+      } catch (err) {
+        console.warn(`Could not count lines in ${repo.name}: ${err.message.split('\n')[0]}`);
+      }
+    }
+    return counted.sort((a, b) => b.lines - a.lines).slice(0, LOC_COUNT);
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+}
+
+// One repository from topByLines as an isometric tower in the galaxy's
+// terminal window: height follows its line count against the tallest card,
+// each storey is one language sized by bytes, and a scan line climbs it.
+function locCard({ repo, lines }, index, maxLines) {
+  const width = 410;
+  const height = 220;
+  const total = repoBytes(repo) || 1;
+  const stars = compact(repo.stargazerCount);
+  const color = repo.primaryLanguage?.color || theme.muted;
+  const top = repo.languages.edges.slice(0, 4).map(({ size, node }) => ({ name: node.name, color: node.color || theme.muted, size }));
+  const rest = total - top.reduce((sum, l) => sum + l.size, 0);
+  const storeys = rest > 0 ? [...top, { name: 'Other', color: theme.faint, size: rest }] : top;
+
+  // Tower: footprint half-width s, base centre (cx, baseY), rises h pixels.
+  const cx = 318;
+  const baseY = 186;
+  const s = 34;
+  const h = 26 + 96 * (lines / (maxLines || lines || 1));
+  const rhomb = (y, w = s) => [[cx, y - w / 2], [cx + w, y], [cx, y + w / 2], [cx - w, y]];
+  // The tower stacks only the named languages, so its cap is never "Other".
+  const shown = top.reduce((sum, l) => sum + l.size, 0) || 1;
+  let y0 = baseY;
+  const layers = top
+    .map((l, i) => {
+      const y1 = y0 - Math.max((l.size / shown) * h, 2);
+      const left = poly([[cx - s, y1], [cx, y1 + s / 2], [cx, y0 + s / 2], [cx - s, y0]]);
+      const right = poly([[cx + s, y1], [cx, y1 + s / 2], [cx, y0 + s / 2], [cx + s, y0]]);
+      const out = `      <g class="lay" style="--i:${i}"><path d="${left}" fill="${shade(l.color, 0.85)}"/><path d="${right}" fill="${shade(l.color, 0.55)}"/><path d="${poly(rhomb(y1))}" fill="${shade(l.color, 1.25)}"/><path d="M${cx} ${n1(y1 + s / 2)}V${n1(y0 + s / 2)}" stroke="#fff" stroke-opacity=".12"/></g>`;
+      y0 = y1;
+      return out;
+    })
+    .join('\n');
+  const topY = y0;
+
+  // Floor: a 4x4 isometric grid under the tower.
+  const g = 2.2 * s;
+  const grid = Array.from({ length: 5 }, (_, k) => {
+    const t = k / 4;
+    const a = [cx - g + g * t, baseY + s / 2 - (g / 2) * t];
+    const c = [cx - g + g * t, baseY + s / 2 + (g / 2) * t];
+    return `M${n1(a[0])} ${n1(a[1])}L${n1(a[0] + g)} ${n1(a[1] + g / 2)}M${n1(c[0])} ${n1(c[1])}L${n1(c[0] + g)} ${n1(c[1] - g / 2)}`;
+  }).join('');
+
+  const legend = storeys
+    .slice(0, 3)
+    .map((l, i) => {
+      const ly = 164 + i * 18;
+      const pct = `${((l.size / total) * 100).toFixed(0)}%`;
+      return `  <g class="fade" style="--i:${i}"><rect x="20" y="${ly - 8}" width="8" height="8" rx="2" fill="${l.color}"/><text x="36" y="${ly}" class="muted small">${esc(l.name)}</text><line x1="${n1(40 + l.name.length * 6.7)}" y1="${ly - 3}" x2="${n1(204 - pct.length * 6.7)}" y2="${ly - 3}" stroke="${theme.faint}" stroke-dasharray="1 4" stroke-linecap="round"/><text x="210" y="${ly}" class="text small" text-anchor="end">${pct}</text></g>`;
+    })
+    .join('\n');
+
+  const count = lines.toLocaleString('en-US');
+  const body = `  <style>
+    .lay { animation: stack .6s cubic-bezier(.2,.9,.25,1.2) both; animation-delay: calc(var(--i) * 120ms); }
+    .tower { animation: hover 6s ease-in-out infinite; animation-delay: ${(index * -1.1).toFixed(1)}s; }
+    .scan { opacity: 0; animation: scan 3.6s ease-in-out infinite; animation-delay: ${(0.8 + index * 0.4).toFixed(1)}s; }
+    .cur { animation: blink 1.1s steps(1) infinite; }
+    .fade { animation: fade .6s ease-out both; animation-delay: calc(.4s + var(--i) * 80ms); }
+    .halo { animation: pulse 6s ease-in-out infinite; animation-delay: ${(index * -1.1).toFixed(1)}s; }
+    @keyframes stack { from { opacity: 0; transform: translateY(-26px); } }
+    @keyframes hover { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes scan { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: .9; } 85% { opacity: .9; } 100% { opacity: 0; transform: translateY(${n1(topY - baseY)}px); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: .3; } }
+    ${REDUCED_MOTION}
+  </style>
+  <defs>
+    <radialGradient id="halo"><stop offset="0" stop-color="${color}" stop-opacity=".45"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient>
+  </defs>
+  <text x="${width - 14}" y="${height - 12}" text-anchor="end" style="font-size:96px;font-weight:800;fill:#fff;fill-opacity:.035">${String(index + 1).padStart(2, '0')}</text>
+  <ellipse class="halo" cx="${cx}" cy="${baseY + s / 2}" rx="${g}" ry="${g / 2}" fill="url(#halo)"/>
+  <path d="${grid}" stroke="${theme.border}" stroke-width=".8"/>
+  <g class="tower">
+${layers}
+    <path class="scan" d="${poly(rhomb(baseY))}" fill="none" stroke="${theme.text}" stroke-width="1.2"/>
+  </g>
+  <text x="20" y="66" class="text" style="font-size:17px;font-weight:700"><tspan class="muted" style="font-weight:400">#${index + 1}</tspan> ${esc(repo.name)}</text>
+  <path d="${STAR}" transform="translate(20, 78)" fill="${theme.orange}"/>
+  <text x="36" y="88" class="muted small"><tspan class="text">${stars}</tspan>  ·  ${esc(repo.primaryLanguage?.name || 'mixed')}</text>
+  <text x="20" y="128" style="font-size:28px;font-weight:700;fill:${color}">${count}</text>
+  <rect class="cur" x="${n1(24 + count.length * 16.9)}" y="108" width="11" height="22" fill="${color}" fill-opacity=".75"/>
+  <text x="20" y="146" class="muted small">lines of code</text>
+${legend}`;
+  return card({
+    width,
+    height,
+    command: `loc ./${repo.name} --tower`,
+    label: `${repo.name}: ${count} lines of code, ${storeys
+      .slice(0, 3)
+      .map((l) => `${l.name} ${((l.size / total) * 100).toFixed(0)}%`)
+      .join(', ')}, ${repo.stargazerCount} stars`,
+    body,
+  });
+}
+
+// Public repositories started each year as 3D columns on an isometric floor,
+// one storey per primary language, with the year's leading language named
+// above its column: the move from one language to the next reads left to right.
+function driftCard(data) {
+  const width = 840;
+  const height = 404;
+  const byYear = new Map();
+  const totals = new Map();
+  for (const repo of data.repos) {
+    const year = Number(repo.createdAt.slice(0, 4));
+    const name = repo.primaryLanguage?.name || 'Other';
+    const color = repo.primaryLanguage?.color || theme.muted;
+    if (!byYear.has(year)) byYear.set(year, new Map());
+    const row = byYear.get(year);
+    row.set(name, { name, color, count: (row.get(name)?.count || 0) + 1 });
+    totals.set(name, { name, color, count: (totals.get(name)?.count || 0) + 1 });
+  }
+  const first = Math.min(...byYear.keys());
+  const last = new Date().getUTCFullYear();
+  const years = Array.from({ length: last - first + 1 }, (_, i) => first + i);
+  // Same language order in every column, largest overall at the bottom.
+  const order = [...totals.values()].sort((a, b) => b.count - a.count).map((l) => l.name);
+  const maxCount = Math.max(...years.map((y) => [...(byYear.get(y)?.values() || [])].reduce((s, l) => s + l.count, 0)), 1);
+
+  const left = 56;
+  const right = width - 40;
+  const baseY = height - 66;
+  const chartH = 220;
+  const step = (right - left) / years.length;
+  const w = Math.min(step * 0.52, 54);
+  const d = [Math.min(w * 0.32, 15), -Math.min(w * 0.22, 10)];
+  const tick = Math.max(Math.ceil(maxCount / 4 / 5) * 5, 1); // round grid steps: 5, 10, 15...
+  const unit = chartH / (tick * 4);
+
+  // Floor: a slanted slab the columns stand on, with a tick per year.
+  const floor = `<path d="${poly([[left - 14, baseY], [right, baseY], [right + d[0] * 1.6, baseY + d[1] * 1.6], [left - 14 + d[0] * 1.6, baseY + d[1] * 1.6]])}" fill="#141418"/><path d="${poly([[left - 14, baseY], [right, baseY], [right, baseY + 5], [left - 14, baseY + 5]])}" fill="#0f0f12"/>`;
+  const gridLines = Array.from({ length: 4 }, (_, k) => {
+    const v = (k + 1) * tick;
+    const y = baseY - v * unit;
+    return `<line x1="${left - 14}" y1="${n1(y)}" x2="${right}" y2="${n1(y)}" stroke="${theme.faint}" stroke-dasharray="1 5" stroke-linecap="round"/><text x="${left - 22}" y="${n1(y + 4)}" class="muted small" text-anchor="end">${v}</text>`;
+  }).join('');
+
+  const columns = years
+    .map((year, i) => {
+      const x = left + i * step + (step - w) / 2;
+      const row = byYear.get(year) || new Map();
+      const stack = order.filter((n) => row.has(n)).map((n) => row.get(n));
+      const count = stack.reduce((s, l) => s + l.count, 0);
+      let y0 = baseY;
+      const storeys = stack
+        .map((l) => {
+          const y1 = y0 - l.count * unit;
+          const front = poly([[x, y1], [x + w, y1], [x + w, y0], [x, y0]]);
+          const side = poly([[x + w, y1], [x + w + d[0], y1 + d[1]], [x + w + d[0], y0 + d[1]], [x + w, y0]]);
+          const lid = poly([[x, y1], [x + w, y1], [x + w + d[0], y1 + d[1]], [x + d[0], y1 + d[1]]]);
+          y0 = y1;
+          return `<path d="${front}" fill="${shade(l.color, 0.85)}"/><path d="${side}" fill="${shade(l.color, 0.5)}"/><path d="${lid}" fill="${shade(l.color, 1.25)}"/><path d="M${n1(x)} ${n1(y1)}H${n1(x + w)}" stroke="${theme.bg}" stroke-opacity=".5"/>`;
+        })
+        .join('');
+      const lead = [...row.values()].sort((a, b) => b.count - a.count || order.indexOf(a.name) - order.indexOf(b.name))[0];
+      const label = lead
+        ? `<text x="${n1(x + w / 2 + d[0] / 2)}" y="${n1(y0 + d[1] - 22)}" text-anchor="middle" class="small" style="fill:${lead.color}">${esc(lead.name)}</text><text x="${n1(x + w / 2 + d[0] / 2)}" y="${n1(y0 + d[1] - 8)}" text-anchor="middle" class="text small" font-weight="600">${count}</text>`
+        : '';
+      return `    <g class="col" style="--i:${i}"><ellipse cx="${n1(x + w / 2 + d[0] / 2)}" cy="${n1(baseY + d[1] / 2 + 2)}" rx="${n1(w / 2 + 8)}" ry="5" fill="#000" opacity=".5"/>${storeys}${label}</g>
+    <text x="${n1(x + w / 2)}" y="${baseY + 24}" text-anchor="middle" class="muted small">${year}</text>`;
+    })
+    .join('\n');
+
+  let lx = 24;
+  const legend = order
+    .slice(0, 7)
+    .map((name) => {
+      const l = totals.get(name);
+      const out = `<rect x="${lx}" y="${height - 26}" width="8" height="8" rx="2" fill="${l.color}"/><text x="${lx + 13}" y="${height - 18}" class="muted small">${esc(l.name)}</text>`;
+      lx += 13 + l.name.length * 6.7 + 18;
+      return out;
+    })
+    .join('');
+
+  const firstLead = [...(byYear.get(first)?.values() || [])].sort((a, b) => b.count - a.count)[0];
+  const recent = [...(byYear.get(last)?.values() || byYear.get(last - 1)?.values() || [])].sort((a, b) => b.count - a.count)[0];
+  const body = `  <style>
+    .col { transform-box: fill-box; transform-origin: bottom; animation: rise .9s cubic-bezier(.2,.9,.25,1.1) both; animation-delay: calc(var(--i) * 110ms); }
+    @keyframes rise { from { opacity: 0; transform: scaleY(.05); } }
+    ${REDUCED_MOTION}
+  </style>
+  <text x="24" y="62" class="text" style="font-size:20px;font-weight:700">language drift<tspan class="muted small" dx="9" style="font-weight:400">${first} to ${last}</tspan></text>
+  <text x="24" y="80" class="muted small">public repositories started each year, stacked by language</text>
+  ${floor}
+  ${gridLines}
+${columns}
+  ${legend}`;
+  return card({
+    width,
+    height,
+    command: 'git log --reverse --all | drift --3d',
+    label: `Language drift: public repositories by ${LOGIN} started each year from ${first} to ${last}, stacked by primary language.${firstLead ? ` Started with ${firstLead.name}` : ''}${recent ? `, lately mostly ${recent.name}.` : '.'}`,
+    body,
+  });
+}
+
 // Every public repository as a sphere on a tilted disc that turns slowly:
 // size follows stars, colour follows language, the most starred sit nearest
 // the core. Each sphere rests at its own position, so the picture is complete
@@ -1379,6 +1645,7 @@ const stats = statsCard(data);
 const statsHeight = Number(stats.match(/height="(\d+)"/)[1]);
 const projects = latestProjects(data);
 const releases = releasesCard(data);
+const byLines = await topByLines(data);
 
 await mkdir(OUT_DIR, { recursive: true });
 await writeFile(join(OUT_DIR, 'stats.svg'), stats);
@@ -1395,10 +1662,11 @@ await Promise.all(
     return writeFile(join(OUT_DIR, `featured-${i + 1}.svg`), featuredCard(project, i, repo));
   }),
 );
-await writeFile(join(OUT_DIR, 'architecture.svg'), architectureCard());
 await writeFile(join(OUT_DIR, 'galaxy.svg'), galaxyCard(data));
+await writeFile(join(OUT_DIR, 'drift.svg'), driftCard(data));
 await writeFile(join(OUT_DIR, 'achievements.svg'), achievementsCard(data));
-await updateReadme(projects);
+await Promise.all(byLines.map((entry, i) => writeFile(join(OUT_DIR, `loc-${i + 1}.svg`), locCard(entry, i, byLines[0]?.lines))));
+await updateReadme(projects, byLines);
 
 console.log(
   `Wrote stats for ${LOGIN}: ${data.stars} stars, ${data.commits} commits, ${data.repos.length} public repos, ${data.languages.length} languages, latest: ${projects.map((r) => r.name).join(', ')}`,
