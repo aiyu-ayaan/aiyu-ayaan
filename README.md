@@ -40,12 +40,12 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 
 <!-- latest-projects:start -->
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tty-desktop"><img src="assets/latest-1.svg" width="49%" alt="tty-desktop: Personal Linux desktop setup: GNOME on X11 terminal-style shell, Catppuccin Mocha, zsh kit, clipboard history and snipping, Chrome media bridge. Self-contained kits for Linux Mint." /></a>
-  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/latest-2.svg" width="49%" alt="Aiyu: Developer portfolio &amp; CMS built with Rust (Axum), Vite, React 19, Tailwind 4, and SQLite. Admin panel, 52 themes, Gemini AI, LaTeX resume studio, blog, gallery, cron scheduler, and MCP server." /></a>
+  <a href="https://github.com/aiyu-ayaan/retro-cam"><img src="assets/latest-1.svg" width="49%" alt="retro-cam: Retro film &amp; CCD camera for Android: full-resolution capture, procedural film looks, Material 3 Expressive UI" /></a>
+  <a href="https://github.com/aiyu-ayaan/tty-desktop"><img src="assets/latest-2.svg" width="49%" alt="tty-desktop: Personal Linux desktop setup: GNOME on X11 terminal-style shell, Catppuccin Mocha, zsh kit, clipboard history and snipping, Chrome media bridge. Self-contained kits for Linux Mint." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Parley"><img src="assets/latest-3.svg" width="49%" alt="Parley: Lightweight multi-account WhatsApp Web client for Linux. Each account gets its own window, login and dock icon, with native notifications, tray unread count and autostart. Written in Rust on the system WebKitGTK, no bundled Chromium." /></a>
-  <a href="https://github.com/aiyu-ayaan/film-studio-agents"><img src="assets/latest-4.svg" width="49%" alt="film-studio-agents: AI agent film studio: one prompt to a finished narrated film. Claude Code skills, local TTS, HyperFrames, Remotion, Three.js, ffmpeg." /></a>
+  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/latest-3.svg" width="49%" alt="Aiyu: Developer portfolio &amp; CMS built with Rust (Axum), Vite, React 19, Tailwind 4, and SQLite. Admin panel, 52 themes, Gemini AI, LaTeX resume studio, blog, gallery, cron scheduler, and MCP server." /></a>
+  <a href="https://github.com/aiyu-ayaan/Parley"><img src="assets/latest-4.svg" width="49%" alt="Parley: Lightweight multi-account WhatsApp Web client for Linux. Each account gets its own window, login and dock icon, with native notifications, tray unread count and autostart. Written in Rust on the system WebKitGTK, no bundled Chromium." /></a>
 </p>
 <!-- latest-projects:end -->
 
