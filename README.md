@@ -181,11 +181,11 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 </p>
 <p align="center">
   <a href="https://github.com/aiyu-ayaan/Domus"><img src="assets/loc-3.svg" width="49%" alt="Domus: 91,853 lines of code" /></a>
-  <a href="https://github.com/aiyu-ayaan/Kinema"><img src="assets/loc-4.svg" width="49%" alt="Kinema: 78,842 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-4.svg" width="49%" alt="tasker: 80,203 lines of code" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Monolith"><img src="assets/loc-5.svg" width="49%" alt="Monolith: 78,009 lines of code" /></a>
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-6.svg" width="49%" alt="tasker: 65,017 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Kinema"><img src="assets/loc-5.svg" width="49%" alt="Kinema: 78,842 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Monolith"><img src="assets/loc-6.svg" width="49%" alt="Monolith: 78,009 lines of code" /></a>
 </p>
 <!-- top-loc:end -->
 <sub>Every card on this page is a hand-built SVG: the 3D solids are projected to plain paths by <a href="scripts/generate-stats.mjs"><code>scripts/generate-stats.mjs</code></a>, which has no dependencies, and the motion is CSS inside the image. Each data file is checked against a schema in <a href="data/schema"><code>data/schema</code></a> before anything is built. A GitHub Action in this repository regenerates the cards and the latest-projects links every six hours. The hero, stack and timeline content and every text section on this page live as JSON in <a href="data"><code>data/</code></a>.</sub>
