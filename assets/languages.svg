@@ -25,32 +25,32 @@
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <ellipse cx="205" cy="95" rx="183" ry="5" fill="#000" opacity=".55"/>
-  <g class="seg" style="--i:0"><path d="M20 66L100.4 66L100.4 86L20 86Z" fill="#8762cc"/><path d="M20 66L100.4 66L116.4 55L36 55Z" fill="#b68fff"/><path d="M100.4 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:1"><path d="M100.4 66L168.1 66L168.1 86L100.4 86Z" fill="#27609e"/><path d="M100.4 66L168.1 66L184.1 55L116.4 55Z" fill="#508ccf"/><path d="M168.1 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:2"><path d="M168.1 66L214.7 66L214.7 86L168.1 86Z" fill="#2a5b84"/><path d="M168.1 66L214.7 66L230.7 55L184.1 55Z" fill="#5387b3"/><path d="M214.7 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:3"><path d="M214.7 66L259 66L259 86L214.7 86Z" fill="#c1b348"/><path d="M214.7 66L259 66L275 55L230.7 55Z" fill="#f3e573"/><path d="M259 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:4"><path d="M259 66L291 66L291 86L259 86Z" fill="#b2846a"/><path d="M259 66L291 66L307 55L275 55Z" fill="#e3b396"/><path d="M291 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:5"><path d="M291 66L313.5 66L313.5 86L291 86Z" fill="#ca8f23"/><path d="M291 66L313.5 66L329.5 55L307 55Z" fill="#fcbe4c"/><path d="M313.5 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:6"><path d="M313.5 66L374 66L374 86L313.5 86Z" fill="#6b6b6f"/><path d="M313.5 66L374 66L390 55L329.5 55Z" fill="#98989c"/><path d="M374 66L390 55L390 75L374 86Z" fill="#3c3c3f"/><path d="M374 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:0"><path d="M20 66L100.3 66L100.3 86L20 86Z" fill="#8762cc"/><path d="M20 66L100.3 66L116.3 55L36 55Z" fill="#b68fff"/><path d="M100.3 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:1"><path d="M100.3 66L169.5 66L169.5 86L100.3 86Z" fill="#27609e"/><path d="M100.3 66L169.5 66L185.5 55L116.3 55Z" fill="#508ccf"/><path d="M169.5 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:2"><path d="M169.5 66L215.7 66L215.7 86L169.5 86Z" fill="#2a5b84"/><path d="M169.5 66L215.7 66L231.7 55L185.5 55Z" fill="#5387b3"/><path d="M215.7 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:3"><path d="M215.7 66L259.8 66L259.8 86L215.7 86Z" fill="#c1b348"/><path d="M215.7 66L259.8 66L275.8 55L231.7 55Z" fill="#f3e573"/><path d="M259.8 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:4"><path d="M259.8 66L291.6 66L291.6 86L259.8 86Z" fill="#b2846a"/><path d="M259.8 66L291.6 66L307.6 55L275.8 55Z" fill="#e3b396"/><path d="M291.6 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:5"><path d="M291.6 66L313.9 66L313.9 86L291.6 86Z" fill="#ca8f23"/><path d="M291.6 66L313.9 66L329.9 55L307.6 55Z" fill="#fcbe4c"/><path d="M313.9 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:6"><path d="M313.9 66L374 66L374 86L313.9 86Z" fill="#6b6b6f"/><path d="M313.9 66L374 66L390 55L329.9 55Z" fill="#98989c"/><path d="M374 66L390 55L390 75L374 86Z" fill="#3c3c3f"/><path d="M374 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
   <g class="fade" style="--i:0"><rect x="20" y="112.5" width="10" height="10" rx="2.5" fill="#A97BFF"/>
   <text x="38" y="122" class="text">Kotlin</text>
   <text x="189" y="122" class="muted" text-anchor="end">22.7%</text></g>
   <g class="fade" style="--i:1"><rect x="205" y="112.5" width="10" height="10" rx="2.5" fill="#3178c6"/>
   <text x="223" y="122" class="text">TypeScript</text>
-  <text x="374" y="122" class="muted" text-anchor="end">19.1%</text></g>
+  <text x="374" y="122" class="muted" text-anchor="end">19.5%</text></g>
   <g class="fade" style="--i:2"><rect x="20" y="134.83333333333334" width="10" height="10" rx="2.5" fill="#3572A5"/>
   <text x="38" y="144.33333333333334" class="text">Python</text>
-  <text x="189" y="144.33333333333334" class="muted" text-anchor="end">13.2%</text></g>
+  <text x="189" y="144.33333333333334" class="muted" text-anchor="end">13.1%</text></g>
   <g class="fade" style="--i:3"><rect x="205" y="134.83333333333334" width="10" height="10" rx="2.5" fill="#f1e05a"/>
   <text x="223" y="144.33333333333334" class="text">JavaScript</text>
-  <text x="374" y="144.33333333333334" class="muted" text-anchor="end">12.5%</text></g>
+  <text x="374" y="144.33333333333334" class="muted" text-anchor="end">12.4%</text></g>
   <g class="fade" style="--i:4"><rect x="20" y="157.16666666666666" width="10" height="10" rx="2.5" fill="#dea584"/>
   <text x="38" y="166.66666666666666" class="text">Rust</text>
   <text x="189" y="166.66666666666666" class="muted" text-anchor="end">9.0%</text></g>
   <g class="fade" style="--i:5"><rect x="205" y="157.16666666666666" width="10" height="10" rx="2.5" fill="#fcb32c"/>
   <text x="223" y="166.66666666666666" class="text">MDX</text>
-  <text x="374" y="166.66666666666666" class="muted" text-anchor="end">6.4%</text></g>
+  <text x="374" y="166.66666666666666" class="muted" text-anchor="end">6.3%</text></g>
   <g class="fade" style="--i:6"><rect x="20" y="179.5" width="10" height="10" rx="2.5" fill="#86868b"/>
   <text x="38" y="189" class="text">Other</text>
-  <text x="189" y="189" class="muted" text-anchor="end">17.1%</text></g>
+  <text x="189" y="189" class="muted" text-anchor="end">17.0%</text></g>
 </svg>
