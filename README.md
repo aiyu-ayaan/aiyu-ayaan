@@ -180,7 +180,7 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
   <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/loc-2.svg" width="49%" alt="Aiyu: 123,857 lines of code" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-3.svg" width="49%" alt="tasker: 97,928 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-3.svg" width="49%" alt="tasker: 107,128 lines of code" /></a>
   <a href="https://github.com/aiyu-ayaan/Domus"><img src="assets/loc-4.svg" width="49%" alt="Domus: 91,853 lines of code" /></a>
 </p>
 <p align="center">
