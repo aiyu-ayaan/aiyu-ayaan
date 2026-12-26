@@ -40,12 +40,12 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 
 <!-- latest-projects:start -->
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Findex"><img src="assets/latest-1.svg" width="49%" alt="Findex: Beautiful open-source Android file manager built with Jetpack Compose and Material 3 Expressive. Multi-tab and dual-pane browsing, storage analyzer, duplicate finder, cleaner, archive tools, recycle bin. Fast, fluid and privacy-focused." /></a>
-  <a href="https://github.com/aiyu-ayaan/RideLink"><img src="assets/latest-2.svg" width="49%" alt="RideLink: Open-source TVS Connect alternative for TVS Ntorq 125 (Race XP, XT, SmartXonnect). Google Maps turn-by-turn arrows on the scooter display, caller ID, WhatsApp counts, ride analytics. No account, no cloud, no tracking." /></a>
+  <a href="https://github.com/aiyu-ayaan/Forma"><img src="assets/latest-1.svg" width="49%" alt="Forma: Run Android system images in their own window. A Rust device manager around Google's emulator engine, with an MCP server." /></a>
+  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/latest-2.svg" width="49%" alt="Aiyu: Developer portfolio &amp; CMS built with Rust (Axum), Vite, React 19, Tailwind 4, and SQLite. Admin panel, 52 themes, Gemini AI, LaTeX resume studio, blog, gallery, cron scheduler, and MCP server." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/latest-3.svg" width="49%" alt="tasker: Self-hosted project manager for teams: tasks, milestones, releases, design book and live Markdown notes. Docker server with web, desktop and native Android apps." /></a>
-  <a href="https://github.com/aiyu-ayaan/Dwell"><img src="assets/latest-4.svg" width="49%" alt="Dwell: Self-hosted admin app for web, desktop and Android apps: analytics, remote config, feedback and notifications. Rust. In planning." /></a>
+  <a href="https://github.com/aiyu-ayaan/Findex"><img src="assets/latest-3.svg" width="49%" alt="Findex: Beautiful open-source Android file manager built with Jetpack Compose and Material 3 Expressive. Multi-tab and dual-pane browsing, storage analyzer, duplicate finder, cleaner, archive tools, recycle bin. Fast, fluid and privacy-focused." /></a>
+  <a href="https://github.com/aiyu-ayaan/RideLink"><img src="assets/latest-4.svg" width="49%" alt="RideLink: Open-source TVS Connect alternative for TVS Ntorq 125 (Race XP, XT, SmartXonnect). Google Maps turn-by-turn arrows on the scooter display, caller ID, WhatsApp counts, ride analytics. No account, no cloud, no tracking." /></a>
 </p>
 <!-- latest-projects:end -->
 
@@ -177,7 +177,7 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 <!-- top-loc:start -->
 <p align="center">
   <a href="https://github.com/aiyu-ayaan/BetweenUs"><img src="assets/loc-1.svg" width="49%" alt="BetweenUs: 210,319 lines of code" /></a>
-  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/loc-2.svg" width="49%" alt="Aiyu: 123,857 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/loc-2.svg" width="49%" alt="Aiyu: 124,392 lines of code" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-3.svg" width="49%" alt="tasker: 118,577 lines of code" /></a>
