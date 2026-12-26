@@ -25,7 +25,7 @@
 ## About
 
 <!-- about:start -->
-Software Engineer at [Adrosonic](https://www.adrosonic.com/) in Mumbai, delivering client projects in C#, .NET Core, Azure Functions and APIM. Outside of work I design and ship full-stack systems, mostly in TypeScript and Kotlin.
+Software Engineer at [Adrosonic](https://www.adrosonic.com/) in Pune, delivering client projects in C#, .NET Core, Azure Functions and APIM. Outside of work I design and ship full-stack systems, mostly in TypeScript and Kotlin.
 
 I work spec-first with AI coding agents. The architecture, threat model and phased backlog are written down as context the agent can read (`CLAUDE.md`, decision logs) before any code exists. The agent implements against that contract. I own review, integration and hardening.
 
@@ -40,12 +40,12 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 
 <!-- latest-projects:start -->
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/latest-1.svg" width="49%" alt="tasker: Self-hosted project manager for teams: tasks, milestones, releases, design book and live Markdown notes. Docker server with web, desktop and native Android apps." /></a>
-  <a href="https://github.com/aiyu-ayaan/Dwell"><img src="assets/latest-2.svg" width="49%" alt="Dwell: Self-hosted admin app for web, desktop and Android apps: analytics, remote config, feedback and notifications. Rust. In planning." /></a>
+  <a href="https://github.com/aiyu-ayaan/Dwell"><img src="assets/latest-1.svg" width="49%" alt="Dwell: Self-hosted admin app for web, desktop and Android apps: analytics, remote config, feedback and notifications. Rust. In planning." /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/latest-2.svg" width="49%" alt="tasker: Self-hosted project manager for teams: tasks, milestones, releases, design book and live Markdown notes. Docker server with web, desktop and native Android apps." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tasker-agent-plugin"><img src="assets/latest-3.svg" width="49%" alt="tasker-agent-plugin: Makes AI agents record plans, tasks, decisions and docs in Tasker, from the start of every session" /></a>
-  <a href="https://github.com/aiyu-ayaan/tty-desktop"><img src="assets/latest-4.svg" width="49%" alt="tty-desktop: Personal Linux desktop setup: GNOME on X11 terminal-style shell, Catppuccin Mocha, zsh kit, clipboard history and snipping, Chrome media bridge. Self-contained kits for Linux Mint." /></a>
+  <a href="https://github.com/aiyu-ayaan/tty-desktop"><img src="assets/latest-3.svg" width="49%" alt="tty-desktop: Personal Linux desktop setup: GNOME on X11 terminal-style shell, Catppuccin Mocha, zsh kit, clipboard history and snipping, Chrome media bridge. Self-contained kits for Linux Mint." /></a>
+  <a href="https://github.com/aiyu-ayaan/retro-cam"><img src="assets/latest-4.svg" width="49%" alt="retro-cam: Retro film &amp; CCD camera for Android: full-resolution capture, procedural film looks, Material 3 Expressive UI" /></a>
 </p>
 <!-- latest-projects:end -->
 
@@ -180,12 +180,12 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
   <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/loc-2.svg" width="49%" alt="Aiyu: 123,857 lines of code" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-3.svg" width="49%" alt="tasker: 117,252 lines of code" /></a>
-  <a href="https://github.com/aiyu-ayaan/Domus"><img src="assets/loc-4.svg" width="49%" alt="Domus: 91,853 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-3.svg" width="49%" alt="tasker: 117,617 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Kinema"><img src="assets/loc-4.svg" width="49%" alt="Kinema: 78,842 lines of code" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Kinema"><img src="assets/loc-5.svg" width="49%" alt="Kinema: 78,842 lines of code" /></a>
-  <a href="https://github.com/aiyu-ayaan/Monolith"><img src="assets/loc-6.svg" width="49%" alt="Monolith: 78,009 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Monolith"><img src="assets/loc-5.svg" width="49%" alt="Monolith: 78,009 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/learn"><img src="assets/loc-6.svg" width="49%" alt="learn: 55,293 lines of code" /></a>
 </p>
 <!-- top-loc:end -->
 <sub>Every card on this page is a hand-built SVG: the 3D solids are projected to plain paths by <a href="scripts/generate-stats.mjs"><code>scripts/generate-stats.mjs</code></a>, which has no dependencies, and the motion is CSS inside the image. Each data file is checked against a schema in <a href="data/schema"><code>data/schema</code></a> before anything is built. A GitHub Action in this repository regenerates the cards and the latest-projects links every six hours. The hero, stack and timeline content and every text section on this page live as JSON in <a href="data"><code>data/</code></a>.</sub>
