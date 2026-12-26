@@ -40,12 +40,12 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 
 <!-- latest-projects:start -->
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Dwell"><img src="assets/latest-1.svg" width="49%" alt="Dwell: Self-hosted admin app for web, desktop and Android apps: analytics, remote config, feedback and notifications. Rust. In planning." /></a>
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/latest-2.svg" width="49%" alt="tasker: Self-hosted project manager for teams: tasks, milestones, releases, design book and live Markdown notes. Docker server with web, desktop and native Android apps." /></a>
+  <a href="https://github.com/aiyu-ayaan/Findex"><img src="assets/latest-1.svg" width="49%" alt="Findex: Beautiful open-source Android file manager built with Jetpack Compose and Material 3 Expressive. Multi-tab and dual-pane browsing, storage analyzer, duplicate finder, cleaner, archive tools, recycle bin. Fast, fluid and privacy-focused." /></a>
+  <a href="https://github.com/aiyu-ayaan/RideLink"><img src="assets/latest-2.svg" width="49%" alt="RideLink: Open-source TVS Connect alternative for TVS Ntorq 125 (Race XP, XT, SmartXonnect). Google Maps turn-by-turn arrows on the scooter display, caller ID, WhatsApp counts, ride analytics. No account, no cloud, no tracking." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tty-desktop"><img src="assets/latest-3.svg" width="49%" alt="tty-desktop: Personal Linux desktop setup: GNOME on X11 terminal-style shell, Catppuccin Mocha, zsh kit, clipboard history and snipping, Chrome media bridge. Self-contained kits for Linux Mint." /></a>
-  <a href="https://github.com/aiyu-ayaan/retro-cam"><img src="assets/latest-4.svg" width="49%" alt="retro-cam: Retro film &amp; CCD camera for Android: full-resolution capture, procedural film looks, Material 3 Expressive UI" /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/latest-3.svg" width="49%" alt="tasker: Self-hosted project manager for teams: tasks, milestones, releases, design book and live Markdown notes. Docker server with web, desktop and native Android apps." /></a>
+  <a href="https://github.com/aiyu-ayaan/Dwell"><img src="assets/latest-4.svg" width="49%" alt="Dwell: Self-hosted admin app for web, desktop and Android apps: analytics, remote config, feedback and notifications. Rust. In planning." /></a>
 </p>
 <!-- latest-projects:end -->
 
@@ -180,7 +180,7 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
   <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/loc-2.svg" width="49%" alt="Aiyu: 123,857 lines of code" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-3.svg" width="49%" alt="tasker: 117,617 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-3.svg" width="49%" alt="tasker: 118,577 lines of code" /></a>
   <a href="https://github.com/aiyu-ayaan/Kinema"><img src="assets/loc-4.svg" width="49%" alt="Kinema: 78,842 lines of code" /></a>
 </p>
 <p align="center">
