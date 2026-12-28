@@ -40,12 +40,12 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 
 <!-- latest-projects:start -->
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Findex"><img src="assets/latest-1.svg" width="49%" alt="Findex: Beautiful open-source Android file manager built with Jetpack Compose and Material 3 Expressive. Multi-tab and dual-pane browsing, storage analyzer, duplicate finder, cleaner, archive tools, recycle bin. Fast, fluid and privacy-focused." /></a>
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/latest-2.svg" width="49%" alt="tasker: Self-hosted project manager for teams: tasks, milestones, releases, design book and live Markdown notes. Docker server with web, desktop and native Android apps." /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/latest-1.svg" width="49%" alt="tasker: Self-hosted project manager for teams: tasks, milestones, releases, design book and live Markdown notes. Docker server with web, desktop and native Android apps." /></a>
+  <a href="https://github.com/aiyu-ayaan/aiyu-store"><img src="assets/latest-2.svg" width="49%" alt="aiyu-store: App store for every Aiyu app: install, update and follow releases on Android, Linux and the web. Self-hosted Rust server, Tauri desktop app, Jetpack Compose Android app." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Forma"><img src="assets/latest-3.svg" width="49%" alt="Forma: Run Android system images in their own window. A Rust device manager around Google's emulator engine, with an MCP server." /></a>
-  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/latest-4.svg" width="49%" alt="Aiyu: Developer portfolio &amp; CMS built with Rust (Axum), Vite, React 19, Tailwind 4, and SQLite. Admin panel, 52 themes, Gemini AI, LaTeX resume studio, blog, gallery, cron scheduler, and MCP server." /></a>
+  <a href="https://github.com/aiyu-ayaan/Worth"><img src="assets/latest-3.svg" width="49%" alt="Worth: Offline-first Android personal finance tracker built with Jetpack Compose and Material 3 Expressive — track salary, EMIs, expenses, net worth vault, and spending pace." /></a>
+  <a href="https://github.com/aiyu-ayaan/Switchboard"><img src="assets/latest-4.svg" width="49%" alt="Switchboard: Control your PC from your phone: brightness and contrast for every monitor (DDC/CI), volume, media playback and power. End-to-end encrypted on your own network, QR pairing, no account. Rust daemon, Electron desktop app, native Android." /></a>
 </p>
 <!-- latest-projects:end -->
 
@@ -176,16 +176,16 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 
 <!-- top-loc:start -->
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/BetweenUs"><img src="assets/loc-1.svg" width="49%" alt="BetweenUs: 210,319 lines of code" /></a>
-  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/loc-2.svg" width="49%" alt="Aiyu: 124,392 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/BetweenUs"><img src="assets/loc-1.svg" width="49%" alt="BetweenUs: 210,329 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-2.svg" width="49%" alt="tasker: 130,432 lines of code" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-3.svg" width="49%" alt="tasker: 123,571 lines of code" /></a>
-  <a href="https://github.com/aiyu-ayaan/Kinema"><img src="assets/loc-4.svg" width="49%" alt="Kinema: 78,842 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/loc-3.svg" width="49%" alt="Aiyu: 124,398 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/Kinema"><img src="assets/loc-4.svg" width="49%" alt="Kinema: 78,852 lines of code" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/aiyu-ayaan/Monolith"><img src="assets/loc-5.svg" width="49%" alt="Monolith: 78,009 lines of code" /></a>
-  <a href="https://github.com/aiyu-ayaan/learn"><img src="assets/loc-6.svg" width="49%" alt="learn: 55,293 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/learn"><img src="assets/loc-6.svg" width="49%" alt="learn: 55,299 lines of code" /></a>
 </p>
 <!-- top-loc:end -->
 <sub>Every card on this page is a hand-built SVG: the 3D solids are projected to plain paths by <a href="scripts/generate-stats.mjs"><code>scripts/generate-stats.mjs</code></a>, which has no dependencies, and the motion is CSS inside the image. Each data file is checked against a schema in <a href="data/schema"><code>data/schema</code></a> before anything is built. A GitHub Action in this repository regenerates the cards and the latest-projects links every six hours. The hero, stack and timeline content and every text section on this page live as JSON in <a href="data"><code>data/</code></a>.</sub>
