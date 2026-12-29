@@ -40,12 +40,12 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 
 <!-- latest-projects:start -->
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/latest-1.svg" width="49%" alt="tasker: Self-hosted project manager for teams: tasks, milestones, releases, design book and live Markdown notes. Docker server with web, desktop and native Android apps." /></a>
-  <a href="https://github.com/aiyu-ayaan/aiyu-store"><img src="assets/latest-2.svg" width="49%" alt="aiyu-store: App store for every Aiyu app: install, update and follow releases on Android, Linux and the web. Self-hosted Rust server, Tauri desktop app, Jetpack Compose Android app." /></a>
+  <a href="https://github.com/aiyu-ayaan/Findex"><img src="assets/latest-1.svg" width="49%" alt="Findex: Beautiful open-source Android file manager built with Jetpack Compose and Material 3 Expressive. Multi-tab and dual-pane browsing, storage analyzer, duplicate finder, cleaner, archive tools, recycle bin. Fast, fluid and privacy-focused." /></a>
+  <a href="https://github.com/aiyu-ayaan/Forma"><img src="assets/latest-2.svg" width="49%" alt="Forma: Run Android system images in their own window. A Rust device manager around Google's emulator engine, with an MCP server." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/aiyu-ayaan/Worth"><img src="assets/latest-3.svg" width="49%" alt="Worth: Offline-first Android personal finance tracker built with Jetpack Compose and Material 3 Expressive — track salary, EMIs, expenses, net worth vault, and spending pace." /></a>
-  <a href="https://github.com/aiyu-ayaan/Switchboard"><img src="assets/latest-4.svg" width="49%" alt="Switchboard: Control your PC from your phone: brightness and contrast for every monitor (DDC/CI), volume, media playback and power. End-to-end encrypted on your own network, QR pairing, no account. Rust daemon, Electron desktop app, native Android." /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/latest-3.svg" width="49%" alt="tasker: Self-hosted project manager for teams: tasks, milestones, releases, design book and live Markdown notes. Docker server with web, desktop and native Android apps." /></a>
+  <a href="https://github.com/aiyu-ayaan/aiyu-store"><img src="assets/latest-4.svg" width="49%" alt="aiyu-store: App store for every Aiyu app: install, update and follow releases on Android, Linux and the web. Self-hosted Rust server, Tauri desktop app, Jetpack Compose Android app." /></a>
 </p>
 <!-- latest-projects:end -->
 
@@ -177,7 +177,7 @@ The four repositories I pushed to most recently. This section rebuilds itself ev
 <!-- top-loc:start -->
 <p align="center">
   <a href="https://github.com/aiyu-ayaan/BetweenUs"><img src="assets/loc-1.svg" width="49%" alt="BetweenUs: 210,329 lines of code" /></a>
-  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-2.svg" width="49%" alt="tasker: 130,432 lines of code" /></a>
+  <a href="https://github.com/aiyu-ayaan/tasker"><img src="assets/loc-2.svg" width="49%" alt="tasker: 165,377 lines of code" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/aiyu-ayaan/Aiyu"><img src="assets/loc-3.svg" width="49%" alt="Aiyu: 124,398 lines of code" /></a>
