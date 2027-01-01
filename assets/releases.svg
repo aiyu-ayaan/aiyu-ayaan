@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="279" viewBox="0 0 840 279" role="img" aria-label="Latest releases by aiyu-ayaan: Vocalize v0.0.1-alpha.1, Findex v1.0.4, tasker v1.0.2, Dwell server-v0.1.0-alpha.3, Forma v1.0.1, aiyu-store v0.0.1-alpha.2, Aiyu v7.0.8, RideLink v1.3.1-alpha.1">
-  <title>Latest releases by aiyu-ayaan: Vocalize v0.0.1-alpha.1, Findex v1.0.4, tasker v1.0.2, Dwell server-v0.1.0-alpha.3, Forma v1.0.1, aiyu-store v0.0.1-alpha.2, Aiyu v7.0.8, RideLink v1.3.1-alpha.1</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="279" viewBox="0 0 840 279" role="img" aria-label="Latest releases by aiyu-ayaan: Vocalize v0.0.1-alpha.2, tasker v1.0.3, Findex v1.0.4, Dwell server-v0.1.0-alpha.3, Forma v1.0.1, aiyu-store v0.0.1-alpha.2, Aiyu v7.0.8, RideLink v1.3.1-alpha.1">
+  <title>Latest releases by aiyu-ayaan: Vocalize v0.0.1-alpha.2, tasker v1.0.3, Findex v1.0.4, Dwell server-v0.1.0-alpha.3, Forma v1.0.1, aiyu-store v0.0.1-alpha.2, Aiyu v7.0.8, RideLink v1.3.1-alpha.1</title>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13px; }
     .muted { fill: #86868b; }
@@ -28,29 +28,29 @@
     <path d="M32 56L26 59L26 65L32 62Z" fill="#644a3b"/>
     <text x="44" y="64" class="text" font-weight="600">Vocalize</text>
     <line x1="118.4" y1="60" x2="438.8" y2="60" stroke="#3a3a3c" stroke-dasharray="1 5" stroke-linecap="round"/>
-    <text x="560" y="64" text-anchor="end" fill="#ff9f0a" font-weight="600">v0.0.1-alpha.1</text>
+    <text x="560" y="64" text-anchor="end" fill="#ff9f0a" font-weight="600">v0.0.1-alpha.2</text>
     <text x="690" y="64" text-anchor="end" class="muted">Rust</text>
     <text x="820" y="64" text-anchor="end" class="text">Dec 31, 2026</text>
   </g>
   <g class="row" style="--i:1">
-    <path d="M26 80L32 83L26 86L20 83Z" fill="#ba95ff"/>
-    <path d="M20 83L26 86L26 92L20 89Z" fill="#7f5cbf"/>
-    <path d="M32 83L26 86L26 92L32 89Z" fill="#4c3773"/>
-    <text x="44" y="91" class="text" font-weight="600">Findex</text>
+    <path d="M26 80L32 83L26 86L20 83Z" fill="#5a93d1"/>
+    <path d="M20 83L26 86L26 92L20 89Z" fill="#255a95"/>
+    <path d="M32 83L26 86L26 92L32 89Z" fill="#163659"/>
+    <text x="44" y="91" class="text" font-weight="600">tasker</text>
     <line x1="102.8" y1="87" x2="501.2" y2="87" stroke="#3a3a3c" stroke-dasharray="1 5" stroke-linecap="round"/>
-    <text x="560" y="91" text-anchor="end" fill="#30d158" font-weight="600">v1.0.4</text>
-    <text x="690" y="91" text-anchor="end" class="muted">Kotlin</text>
+    <text x="560" y="91" text-anchor="end" fill="#30d158" font-weight="600">v1.0.3</text>
+    <text x="690" y="91" text-anchor="end" class="muted">TypeScript</text>
     <text x="820" y="91" text-anchor="end" class="text">Dec 31, 2026</text>
   </g>
   <g class="row" style="--i:2">
-    <path d="M26 107L32 110L26 113L20 110Z" fill="#5a93d1"/>
-    <path d="M20 110L26 113L26 119L20 116Z" fill="#255a95"/>
-    <path d="M32 110L26 113L26 119L32 116Z" fill="#163659"/>
-    <text x="44" y="118" class="text" font-weight="600">tasker</text>
+    <path d="M26 107L32 110L26 113L20 110Z" fill="#ba95ff"/>
+    <path d="M20 110L26 113L26 119L20 116Z" fill="#7f5cbf"/>
+    <path d="M32 110L26 113L26 119L32 116Z" fill="#4c3773"/>
+    <text x="44" y="118" class="text" font-weight="600">Findex</text>
     <line x1="102.8" y1="114" x2="501.2" y2="114" stroke="#3a3a3c" stroke-dasharray="1 5" stroke-linecap="round"/>
-    <text x="560" y="118" text-anchor="end" fill="#30d158" font-weight="600">v1.0.2</text>
-    <text x="690" y="118" text-anchor="end" class="muted">TypeScript</text>
-    <text x="820" y="118" text-anchor="end" class="text">Dec 30, 2026</text>
+    <text x="560" y="118" text-anchor="end" fill="#30d158" font-weight="600">v1.0.4</text>
+    <text x="690" y="118" text-anchor="end" class="muted">Kotlin</text>
+    <text x="820" y="118" text-anchor="end" class="text">Dec 31, 2026</text>
   </g>
   <g class="row" style="--i:3">
     <path d="M26 134L32 137L26 140L20 137Z" fill="#e5b79d"/>
