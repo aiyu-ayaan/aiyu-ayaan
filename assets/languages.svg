@@ -26,11 +26,11 @@
   </style>
   <ellipse cx="205" cy="95" rx="183" ry="5" fill="#000" opacity=".55"/>
   <g class="seg" style="--i:0"><path d="M20 66L101.6 66L101.6 86L20 86Z" fill="#8762cc"/><path d="M20 66L101.6 66L117.6 55L36 55Z" fill="#b68fff"/><path d="M101.6 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:1"><path d="M101.6 66L171.6 66L171.6 86L101.6 86Z" fill="#27609e"/><path d="M101.6 66L171.6 66L187.6 55L117.6 55Z" fill="#508ccf"/><path d="M171.6 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:2"><path d="M171.6 66L215.4 66L215.4 86L171.6 86Z" fill="#2a5b84"/><path d="M171.6 66L215.4 66L231.4 55L187.6 55Z" fill="#5387b3"/><path d="M215.4 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:3"><path d="M215.4 66L257.2 66L257.2 86L215.4 86Z" fill="#c1b348"/><path d="M215.4 66L257.2 66L273.2 55L231.4 55Z" fill="#f3e573"/><path d="M257.2 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:4"><path d="M257.2 66L295.4 66L295.4 86L257.2 86Z" fill="#b2846a"/><path d="M257.2 66L295.4 66L311.4 55L273.2 55Z" fill="#e3b396"/><path d="M295.4 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
-  <g class="seg" style="--i:5"><path d="M295.4 66L316.4 66L316.4 86L295.4 86Z" fill="#ca8f23"/><path d="M295.4 66L316.4 66L332.4 55L311.4 55Z" fill="#fcbe4c"/><path d="M316.4 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:1"><path d="M101.6 66L171.8 66L171.8 86L101.6 86Z" fill="#27609e"/><path d="M101.6 66L171.8 66L187.8 55L117.6 55Z" fill="#508ccf"/><path d="M171.8 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:2"><path d="M171.8 66L215.6 66L215.6 86L171.8 86Z" fill="#2a5b84"/><path d="M171.8 66L215.6 66L231.6 55L187.8 55Z" fill="#5387b3"/><path d="M215.6 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:3"><path d="M215.6 66L257.3 66L257.3 86L215.6 86Z" fill="#c1b348"/><path d="M215.6 66L257.3 66L273.3 55L231.6 55Z" fill="#f3e573"/><path d="M257.3 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:4"><path d="M257.3 66L295.5 66L295.5 86L257.3 86Z" fill="#b2846a"/><path d="M257.3 66L295.5 66L311.5 55L273.3 55Z" fill="#e3b396"/><path d="M295.5 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
+  <g class="seg" style="--i:5"><path d="M295.5 66L316.4 66L316.4 86L295.5 86Z" fill="#ca8f23"/><path d="M295.5 66L316.4 66L332.4 55L311.5 55Z" fill="#fcbe4c"/><path d="M316.4 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
   <g class="seg" style="--i:6"><path d="M316.4 66L374 66L374 86L316.4 86Z" fill="#6b6b6f"/><path d="M316.4 66L374 66L390 55L332.4 55Z" fill="#98989c"/><path d="M374 66L390 55L390 75L374 86Z" fill="#3c3c3f"/><path d="M374 66V86" stroke="#0b0b0d" stroke-opacity=".55"/></g>
   <g class="fade" style="--i:0"><rect x="20" y="112.5" width="10" height="10" rx="2.5" fill="#A97BFF"/>
   <text x="38" y="122" class="text">Kotlin</text>
